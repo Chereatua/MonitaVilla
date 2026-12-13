@@ -486,7 +486,7 @@ section { padding: clamp(4rem, 9vw, 7.5rem) 0; }
 .serenity {
   position: relative;
   overflow: hidden;
-  background: var(--lagon-profond);
+  background: linear-gradient(135deg, var(--lagon) 0%, var(--lagon-profond) 100%);
   color: #fff;
   text-align: center;
 }
